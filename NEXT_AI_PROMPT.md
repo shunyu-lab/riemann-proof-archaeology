@@ -48,13 +48,13 @@
 1. `README.md`：当前发布范围和总状态。
 2. `STATUS.md`：目标 A 的完成项与欠账。
 3. `manuscript/README.md`：22 章合订稿的结构与当前状态。
-4. `manuscript/riemann_proof_archaeology_full_draft.md`：完整合订稿。公开仓库按章节保存；若本地尚无该文件，先运行 `python scripts/assemble_full_draft.py`，或按 `manuscript/README.md` 逐章阅读。
+4. `manuscript/riemann_proof_archaeology_full_draft.md`：完整合订稿；若尚未生成，先运行 `python scripts/assemble_full_draft.py`，逐章稿位于 `manuscript/chapters/`。
 5. `analysis/phase8_4/source_final_path_audit.md`：最终路径第二版审计，优先级高于早期误判。
 6. `analysis/phase8_4/O1_O2_core_construction.md`：第二条供给/构造路线；读时保留其路线边界。
 7. `analysis/phase8_5/core_gm_line_by_line.md`：`core_gm` 74 行、阈值与指数账。
 8. `analysis/phase8_5/shapewin_line_by_line.md`：`shapeWin/topDesWin` 九项与固定常数。
-9. `analysis/phase7_5/acceptance_gate.md`、`analysis/phase7_5/architecture_review.md`：架构候选 F 的证据边界。
-10. `analysis/methods/notation_cliff.md`、`analysis/phase6/method_tool_library.md`、`analysis/open/`：符号断层、方法工具候选与开放问题。
+9. `analysis/mia/phase7_5/phase7_5_final_report.md`、`analysis/mia/phase7_6/phase7_6_final_report.md`、`analysis/mia/registry.md`、`analysis/mia/candidates/F_row_every_character.md`：架构候选 F 的证据边界。
+10. `analysis/methodology/tools/README.md`、`analysis/methodology/phase4_tools/method_map.md`、`analysis/methodology/phase5_tools/README.md`：方法工具候选索引；完整符号断层与开放问题记录保留在离线交接包中，公开仓库收录其主要索引与架构审计文件。
 11. `analysis/verification/external_verification_baseline.md`：公开核验与本机状态的边界。
 
 旧文件可能保留当时的阶段性判断。发现冲突时，按“固定源码与可复核证据 > 后期专项审计 > 早期概括”的顺序处理，并写下冲突及修正，不要静默覆盖历史。

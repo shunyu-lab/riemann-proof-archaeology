@@ -7,7 +7,7 @@
 ## 从这里开始
 
 - **交给下一个 AI 直接续作：** [`NEXT_AI_PROMPT.md`](NEXT_AI_PROMPT.md)
-- **手稿导航：** [`manuscript/README.md`](manuscript/README.md)
+- **22 章合订稿：** 运行 `python scripts/assemble_full_draft.py` 生成 `manuscript/riemann_proof_archaeology_full_draft.md`；逐章稿位于 `manuscript/chapters/`
 - **目标 A 状态：** [`STATUS.md`](STATUS.md)
 - **最终路径第二版审计：** [`analysis/phase8_4/source_final_path_audit.md`](analysis/phase8_4/source_final_path_audit.md)
 - **`core_gm` 74 行审计：** [`analysis/phase8_5/core_gm_line_by_line.md`](analysis/phase8_5/core_gm_line_by_line.md)
@@ -15,13 +15,11 @@
 - **外部形式化核验基线：** [`analysis/verification/external_verification_baseline.md`](analysis/verification/external_verification_baseline.md)
 - **固定来源与哈希：** [`research/SOURCES.md`](research/SOURCES.md)
 
-公开仓库按章节保存手稿。运行 `python scripts/assemble_full_draft.py` 可在本地生成 `manuscript/riemann_proof_archaeology_full_draft.md` 合订稿。
-
 ## 当前状态
 
 已完成：
 
-- 22 章、附录 A–F 的人类可读重建稿；
+- 22 章、附录 A–F 的 Markdown 合订稿；
 - 最终主脊 `Row0b → VWin → HostExW → TopG → ChainTied → CoreAtH → core_gm → ZeroFreeAll → EveryCharacter → RH` 的源码重建；
 - `core_gm` 外层 74 行、阈值、常数与指数账审计；
 - `shapeWin/topDesWin` 九项合成及 `(Cabs,C0,eD,eL)=(2,3,2,0)` 的实参审计；
@@ -58,10 +56,25 @@
 
 版本对应、来源差异和证据范围见 `analysis/verification/` 与 `research/SOURCES.md`。
 
-## 下一轮工作
+## 仓库结构
+
+```text
+manuscript/   22 章合订稿、逐章稿和附录
+analysis/     数学重建、依赖审计、开放问题、候选方法工具与阶段记录
+scripts/      静态索引、合订稿组装、打包和核查脚本
+tests/        轻量离线检查
+indexes/      由有限源码子集生成的声明与文件索引
+reports/      静态检查报告
+research/     来源目录与可得性审计
+data/         清单与处理状态；不包含上游 raw 源码副本
+```
+
+本发布仓库为文本精选版：逐章稿和合订稿组装脚本已入库，合订稿由脚本生成；完整离线交接包（含 290 个精选文件与本地 `MANIFEST.sha256`）由作者保留。本发布版不包含视频、视频工作文件、缓存、不完整 checkout、完整上游源码树或大型证明导出。上游材料请按固定 URL 与 commit 获取；再分发边界见 [`NOTICE.md`](NOTICE.md)。
+
+## 建议的下一轮工作
 
 不要继续重复顶层包装。优先建立声明级闭包总账，然后深入一个真实数学叶子，例如 `link_gl` 或 `link_brest`；并行保持 `ch_core/ch_top` 的显式公式与误差账支线。完整执行规范、审计卡模板、优先级和第一阶段交付要求均写在 [`NEXT_AI_PROMPT.md`](NEXT_AI_PROMPT.md)。
 
-本发布版不包含视频、缓存、不完整 checkout、完整上游源码树或大型证明导出。上游材料请按固定 URL 与 commit 获取；再分发边界见 [`NOTICE.md`](NOTICE.md)。
+## 快照日期
 
-研究内容快照主要形成于 2026-11-26；公开交接仓库于 2026-12-29 整理。外部网页状态必须按各自记录时间理解，后续更新需要重新取证。
+研究内容的当前快照主要形成于 2026-11-26；本交接仓库于 2026-12-29 整理。外部网页状态必须按各自记录时间理解，后续更新需要重新取证。
