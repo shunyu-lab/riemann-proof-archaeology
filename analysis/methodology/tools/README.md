@@ -24,4 +24,4 @@ All entries are **candidates**. None is promoted to a formal reusable result, a 
 - No candidate supplies the upstream proof of `EveryCharacter`.
 - No candidate is a new RH proof or a verified global simplification.
 - No full Lean constant dependency, axiom closure, compilation-cost, or kernel comparison was run.
-- Stepapov, Fourier, theta-lift, and iterative methods remain upstream research leads rather than tools validated by this pilot; see `analysis/methodology/mathematical_connections/pilot_method_map.md`.
+- Stepanov, Fourier, theta-lift, and iterative methods remain upstream research leads rather than tools validated by this pilot; see `analysis/methodology/mathematical_connections/pilot_method_map.md`.
